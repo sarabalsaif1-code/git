@@ -1,0 +1,10 @@
+$ curl -X PUT http://localhost:5000/customer/auth/review/1 \
+  -H "Content-Type: application/json" \
+  -b cookies.txt \
+  -d '{"review": "Great classic novel with strong themes."}'
+Review successfully added/updated for ISBN 1.
+{
+  "user1": {
+    "review": "Great classic novel with strong themes."
+  }
+}
